@@ -1,0 +1,1 @@
+// StashClash tests placeholder
